@@ -1,0 +1,21 @@
+server:
+  port: 8081
+
+spring:
+  datasource:
+    url: jdbc:postgresql://auth-db:5432/auth_db
+    username: library_user
+    password: library_pass
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+    #flyway:
+      #enabled: true
+      #locations: classpath:db/migration
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+#jwt:
+ #secret: ${JWT_SECRET}
